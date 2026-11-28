@@ -19,9 +19,9 @@ configuration:
   theme:
     cdnCaching: false
     typography:
-      header: Microsoft YaHei # Schibsted Grotesk
-      body: Microsoft YaHei
-      code: JetBrains Mono # Source Sans Pro / IBM Plex Mono
+      header: 'Microsoft YaHei", "Noto Sans SC", "PingFang SC' # Schibsted Grotesk
+      body: 'Microsoft YaHei", "Noto Sans SC", "PingFang SC'
+      code: 'Source Sans Pro", "JetBrains Mono", Consolas, "Courier New' # JetBrains Mono / IBM Plex Mono
     colors:
       lightMode:
         light: "#faf8f8"
@@ -44,7 +44,7 @@ configuration:
         highlight: rgba(143, 159, 169, 0.15)
         textHighlight: "#b3aa0288"
   fonts:
-    fontOrigin: local # or selfHosted / googleFonts
+    fontOrigin: local # local / selfHosted / googleFonts
   links:
     markdownLinkResolution: shortest
   contentIndex:
