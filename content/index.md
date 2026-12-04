@@ -1,6 +1,6 @@
 ---
-created: 2026-11-05T21:13:00+08:00
-modified: 2026-11-23T11:56:04+08:00
+created: 2026-11-05T21:13:00
+modified: 2026-11-28T17:28:42
 publish: true
 title: 首页
 filename: index
@@ -37,4 +37,4 @@ filename: index
 - **[[大学物理B 25-26-2.public|2025学年春季学期]]**（大学物理B）
     - 班级：25生物与医学创新班、25制药2班、25制药3班
 
-![[./assets/2013_cern.jpg|200]]
+![[./assets/2013_cern.jpg|right|200]]
