@@ -1,6 +1,6 @@
 ---
-created: 2026-11-12T07:23:00+08:00
-modified: 2026-11-24T20:36:09+08:00
+created: 2026-11-12T07:23:00
+modified: 2026-12-04T07:25:39
 publish: true
 title: 科学微课设计与制作
 filename: index
@@ -85,6 +85,7 @@ private_counterpart: "[[科学微课设计与制作]]"
 - [[./课件/第03章|第03章]]
 
 ## 课程资源
+- [[./资料/Premiere的使用|Premiere的使用]]
 
 ## 考核方式
 - 平时成绩 = 考勤 x 20% + 课堂表现 x 40% + 作业 x 40%
